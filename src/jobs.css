@@ -1,0 +1,54 @@
+.jobs .measure {
+  display: grid;
+  grid-template-columns: minmax(80px, 32%) 1fr 24px;
+  gap: 12px;
+  align-items: center;
+  margin: 14px 0;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.measure > div {
+  background: var(--line);
+  border-radius: 6px;
+}
+.jobs .measure i {
+  height: 10px;
+  background: var(--accent);
+}
+.jobs .panel h3 {
+  margin-top: 14px;
+}
+.jobs li {
+  margin-bottom: 12px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+.jobs li::marker,
+.jobs summary {
+  color: var(--accent);
+}
+.jobs summary {
+  cursor: pointer;
+}
+.jobs code {
+  overflow-wrap: anywhere;
+}
+.jobs .metrics button {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 480px) {
+  .jobs .metrics {
+    grid-template-columns: 1fr;
+  }
+  .jobs .metrics button {
+    font-size: 14px;
+  }
+}
+.jobs .panel details {
+  margin: 16px 0;
+}
+.jobs .warning {
+  border-left: 3px solid var(--accent);
+  padding-left: 10px;
+}

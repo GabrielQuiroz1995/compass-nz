@@ -1,0 +1,84 @@
+{
+  "start": "2026-11-22",
+  "end": "2026-12-21",
+  "days": 2,
+  "total": 28,
+  "detailed": 25,
+  "sources": [
+    [
+      "linkedin",
+      27
+    ],
+    [
+      "trademe",
+      1
+    ]
+  ],
+  "companies": [
+    [
+      "Global Wave Group",
+      3
+    ],
+    [
+      "Partly",
+      2
+    ],
+    [
+      "ASB Bank",
+      2
+    ],
+    [
+      "Rocket Lab",
+      2
+    ],
+    [
+      "Les Mills International",
+      2
+    ]
+  ],
+  "skills": [
+    [
+      "SQL",
+      10
+    ],
+    [
+      "Java",
+      8
+    ],
+    [
+      "Python",
+      8
+    ],
+    [
+      "AWS",
+      7
+    ],
+    [
+      "React",
+      5
+    ],
+    [
+      "TypeScript",
+      5
+    ],
+    [
+      ".NET",
+      5
+    ],
+    [
+      "Azure",
+      4
+    ]
+  ],
+  "partial": true,
+  "daily": [
+    [
+      "2026-12-16",
+      19
+    ],
+    [
+      "2026-12-21",
+      9
+    ]
+  ]
+}

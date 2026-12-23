@@ -1,0 +1,181 @@
+.experience ol {
+  list-style: none;
+  padding: 0;
+  margin: 30px 0;
+}
+.experience li {
+  display: grid;
+  grid-template-columns: 105px 1fr;
+  position: relative;
+  padding: 0 0 24px 26px;
+}
+.experience li:not(:last-child):before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  bottom: -10px;
+  width: 2px;
+  background: var(--line);
+  left: 5px;
+}
+.experience li:after {
+  content: "";
+  position: absolute;
+  top: 6px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--card);
+  border: 2px solid var(--accent);
+}
+.experience li:nth-child(2):after {
+  background: var(--accent);
+  box-shadow: 0 0 0 5px var(--active);
+}
+.experience li > span {
+  font: 14px/24px monospace;
+  color: var(--accent);
+}
+.experience li:last-child {
+  padding-bottom: 0;
+}
+.experience summary {
+  cursor: pointer;
+  font-weight: 750;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  line-height: 24px;
+}
+.experience summary::-webkit-details-marker {
+  display: none;
+}
+.experience summary svg {
+  width: 18px;
+  flex: none;
+}
+.experience details[open] svg {
+  transform: rotate(180deg);
+}
+.experience details p {
+  margin: 9px 0 0;
+  font-size: 15px;
+}
+.experience hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+.panel {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 22px;
+  margin: 18px 0;
+  background: var(--nav);
+}
+.panel h3 {
+  margin: 0;
+}
+.panel p,
+.panel a {
+  font-size: 13px;
+}
+.panel a {
+  color: var(--accent);
+  width: fit-content;
+  margin-top: 16px;
+}
+.panel button {
+  color: var(--muted);
+  justify-content: center;
+}
+.panel button[aria-pressed="true"] {
+  color: var(--accent);
+}
+.metrics,
+.columns {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+.metrics button {
+  padding: 10px 3px;
+  border-radius: 8px;
+}
+.metrics button[aria-pressed="true"] {
+  background: var(--active);
+}
+.summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 14px;
+  margin: 20px 0;
+}
+.summary b {
+  display: block;
+  font-size: 30px;
+  color: var(--fg);
+}
+.columns button {
+  flex-direction: column;
+  justify-content: end;
+  gap: 6px;
+  padding: 0;
+  font-size: 14px;
+}
+.panel i {
+  display: block;
+  background: #7194bb;
+  border-radius: 6px;
+}
+.columns i {
+  width: 75%;
+  border-radius: 6px 6px 0 0;
+}
+.panel [aria-pressed="true"] i {
+  background: var(--accent);
+}
+.market {
+  display: grid;
+  grid-template-columns: 145px 1fr 60px;
+  width: 100%;
+  text-align: left;
+  padding: 12px 0;
+}
+.market span {
+  background: var(--line);
+  border-radius: 10px;
+}
+.market i {
+  height: 13px;
+}
+.experience :focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+@media (max-width: 610px) {
+  .experience li {
+    display: block;
+  }
+  .panel {
+    padding: 14px 10px;
+    margin-inline: -10px;
+  }
+  .market {
+    grid-template-columns: 95px 1fr 44px;
+    gap: 6px;
+    font-size: 12px;
+  }
+  .metrics button,
+  .columns button {
+    font-size: 12px;
+  }
+  .metrics {
+    gap: 2px;
+  }
+  .experience h1 {
+    font-size: 32px;
+  }
+}
